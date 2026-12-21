@@ -1,0 +1,3 @@
+# 构建 Windows exe 用（build_exe.bat 自动安装）
+PySide6-Essentials>=6.6
+PyInstaller>=6.0

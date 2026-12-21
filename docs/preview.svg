@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="960" height="600" rx="18" fill="#0B3D39"/>
+  <rect x="0" y="0" width="250" height="600" fill="#082E2B"/>
+  <circle cx="125" cy="92" r="46" fill="#FFC93C"/>
+  <circle cx="108" cy="82" r="9" fill="#fff"/><circle cx="142" cy="82" r="9" fill="#fff"/>
+  <circle cx="108" cy="84" r="4.5" fill="#16211C"/><circle cx="142" cy="84" r="4.5" fill="#16211C"/>
+  <rect x="112" y="106" width="26" height="4" rx="2" fill="#16211C"/>
+  <path d="M82 92 a43 43 0 0 1 86 0" fill="none" stroke="#0B3D39" stroke-width="9"/>
+  <rect x="72" y="88" width="16" height="30" rx="7" fill="#0B3D39"/>
+  <rect x="162" y="88" width="16" height="30" rx="7" fill="#0B3D39"/>
+  <text x="125" y="172" text-anchor="middle" font-size="26" font-weight="bold" fill="#E9F0E4">蛙找 WaFind</text>
+  <text x="125" y="198" text-anchor="middle" font-size="13" fill="#9DB8A6">描述一句，找到文件</text>
+  <rect x="28" y="232" width="194" height="96" rx="12" fill="#0E4F4A"/>
+  <text x="46" y="262" font-size="13" fill="#9DB8A6">预索引状态</text>
+  <text x="46" y="290" font-size="17" fill="#E9F0E4">已索引 1,284 个文件</text>
+  <rect x="46" y="304" width="158" height="7" rx="3.5" fill="#082E2B"/>
+  <rect x="46" y="304" width="158" height="7" rx="3.5" fill="#FFC93C"/>
+  <rect x="28" y="348" width="194" height="42" rx="10" fill="#FFC93C"/>
+  <text x="125" y="375" text-anchor="middle" font-size="15" font-weight="bold" fill="#16211C">＋ 添加文件夹</text>
+  <text x="46" y="438" font-size="14" fill="#C9DCCB">后台监听　开启</text>
+  <text x="46" y="472" font-size="14" fill="#C9DCCB">⚙ 设置（45 项）</text>
+  <text x="46" y="556" font-size="12" fill="#7E9A87">全本地 · 不联网 · 无需 API Key</text>
+
+  <rect x="282" y="36" width="642" height="64" rx="16" fill="#FFFFFF"/>
+  <text x="312" y="76" font-size="20" fill="#16211C">上个月海岸的图片</text>
+  <rect x="796" y="48" width="108" height="40" rx="10" fill="#FFC93C"/>
+  <text x="850" y="74" text-anchor="middle" font-size="16" font-weight="bold" fill="#16211C">蛙找</text>
+
+  <g font-size="13">
+    <rect x="282" y="122" width="150" height="32" rx="16" fill="#0E4F4A"/>
+    <text x="357" y="143" text-anchor="middle" fill="#E9F0E4">讲额度的文档</text>
+    <rect x="446" y="122" width="130" height="32" rx="16" fill="#0E4F4A"/>
+    <text x="511" y="143" text-anchor="middle" fill="#E9F0E4">昨天的表格</text>
+    <rect x="590" y="122" width="110" height="32" rx="16" fill="#0E4F4A"/>
+    <text x="645" y="143" text-anchor="middle" fill="#E9F0E4">oz 拼音找</text>
+  </g>
+
+  <g>
+    <rect x="282" y="180" width="642" height="118" rx="14" fill="#FFFFFF"/>
+    <rect x="306" y="204" width="52" height="52" rx="10" fill="#BFE0EE"/>
+    <text x="332" y="238" text-anchor="middle" font-size="22">🖼</text>
+    <text x="378" y="222" font-size="19" font-weight="bold" fill="#16211C">欧洲北部海岸悬崖.png</text>
+    <text x="378" y="250" font-size="13" fill="#46584D">1920×1080 横图 · 高清大图 · 上个月修改</text>
+    <text x="378" y="274" font-size="12" fill="#7E9A87">D:\图片\旅行\欧洲北部海岸悬崖.png</text>
+    <rect x="790" y="206" width="104" height="9" rx="4.5" fill="#E9F0E4"/>
+    <rect x="790" y="206" width="104" height="9" rx="4.5" fill="#B45309"/>
+    <text x="894" y="238" text-anchor="end" font-size="14" font-weight="bold" fill="#B45309">100%</text>
+  </g>
+  <g>
+    <rect x="282" y="318" width="642" height="118" rx="14" fill="#F4F8F0"/>
+    <rect x="306" y="342" width="52" height="52" rx="10" fill="#FCE9B8"/>
+    <text x="332" y="376" text-anchor="middle" font-size="22">📄</text>
+    <text x="378" y="360" font-size="19" font-weight="bold" fill="#16211C">Muse额度使用记录.md</text>
+    <text x="378" y="388" font-size="13" fill="#46584D">……本周额度还剩 39%，重置时间……</text>
+    <text x="378" y="412" font-size="12" fill="#7E9A87">D:\文档\Muse额度使用记录.md</text>
+    <rect x="790" y="344" width="104" height="9" rx="4.5" fill="#E9F0E4"/>
+    <rect x="790" y="344" width="76" height="9" rx="4.5" fill="#B45309"/>
+    <text x="894" y="376" text-anchor="end" font-size="14" font-weight="bold" fill="#B45309">73%</text>
+  </g>
+  <g>
+    <rect x="282" y="456" width="642" height="118" rx="14" fill="#F4F8F0"/>
+    <rect x="306" y="480" width="52" height="52" rx="10" fill="#D8EAD2"/>
+    <text x="332" y="514" text-anchor="middle" font-size="22">📊</text>
+    <text x="378" y="498" font-size="19" font-weight="bold" fill="#16211C">本月账单.csv</text>
+    <text x="378" y="526" font-size="13" fill="#46584D">日期,项目,金额 …… 昨天更新</text>
+    <text x="378" y="550" font-size="12" fill="#7E9A87">D:\文档\本月账单.csv</text>
+    <rect x="790" y="482" width="104" height="9" rx="4.5" fill="#E9F0E4"/>
+    <rect x="790" y="482" width="58" height="9" rx="4.5" fill="#B45309"/>
+    <text x="894" y="514" text-anchor="end" font-size="14" font-weight="bold" fill="#B45309">56%</text>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+Windows 桌面音乐小组件使用说明
+
+Apple Music 在 Windows 上不提供专辑封面，本小组件用五源并行补封面：QQ音乐、酷狗、网易云、Deezer、iTunes。
+背景色跟随专辑主色，收藏按钮支持 Apple Music、汽水音乐、Spotify。
+已开源到 GitHub，版本 v2.3.2。
